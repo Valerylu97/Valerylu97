@@ -57,7 +57,7 @@ Me encanta aprender, crear y mejorar cada día mis habilidades técnicas.
 ## 📌 Proyectos destacados
 
 ### 🚀 **Portafolio Web Profesional**
-🔗 *Próximamente en GitHub Pages*  
+🔗 *https://valerylu97.github.io/Portfolio_Valeria/#*  
 Descripción: Mi sitio web profesional creado con **HTML, CSS y JavaScript**, con dark mode, animaciones e interfaz moderna.
 
 ---
@@ -77,8 +77,8 @@ CRUD básico usando Hooks y localStorage.
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Valeryu97&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valeryu97&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Valerylu97&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valerylu97&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -86,7 +86,7 @@ CRUD básico usando Hooks y localStorage.
 ## 🌐 Conecta conmigo
 
 <p>
-  <a href="https://www.linkedin.com/in/tu-linkedin" target="_blank">
+  <a href="[https://www.linkedin.com/in/tu-linkedin](https://www.linkedin.com/in/alejandra-valeria-lucero-burbano-6b8215283/)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
@@ -94,7 +94,7 @@ CRUD básico usando Hooks y localStorage.
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="mailto:tucorreo@example.com">
+  <a href="valerialucero.burbano@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>

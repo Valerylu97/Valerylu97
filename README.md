@@ -86,17 +86,15 @@ CRUD básico usando Hooks y localStorage.
 ## 🌐 Conecta conmigo
 
 <p>
-  <a href="[https://www.linkedin.com/in/tu-linkedin](https://www.linkedin.com/in/alejandra-valeria-lucero-burbano-6b8215283/)" target="_blank">
+  <a href="https://www.linkedin.com/in/alejandra-valeria-lucero-burbano-6b8215283/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
-  <a href="https://github.com/Valeryu97" target="_blank">
+  <a href="https://github.com/Valerylu97" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="valerialucero.burbano@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <p>🔗 Email: valerialucero.burbano@gmail.com</p>
 </p>
 
 ---

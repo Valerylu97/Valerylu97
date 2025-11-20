@@ -61,19 +61,6 @@ Me encanta aprender, crear y mejorar cada día mis habilidades técnicas.
 Descripción: Mi sitio web profesional creado con **HTML, CSS y JavaScript**, con dark mode, animaciones e interfaz moderna.
 
 ---
-
-### 📝 **ToDo App (JavaScript)**
-Gestor de tareas con manejo del DOM y almacenamiento local.  
-🔗 Repositorio: *próximamente*
-
----
-
-### 🧠 **Notas App (React)**
-CRUD básico usando Hooks y localStorage.  
-🔗 Repositorio: *próximamente*
-
----
-
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
@@ -94,7 +81,7 @@ CRUD básico usando Hooks y localStorage.
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <p>🔗 Email: valerialucero.burbano@gmail.com</p>
+  <p>🔗 <strong>Email:</strong> <a href="mailto:valerialucero.burbano@gmail.com">valerialucero.burbano@gmail.com</a></p>
 </p>
 
 ---

@@ -1,11 +1,5 @@
 <!-- Banner -->
-<p align="center">
-  <img src="A_LinkedIn_profile_banner_for_Valery_Lucero_featur.png" 
-       alt="Banner de Valery Lucero" 
-       style="width:100%; border-radius:12px;">
-</p>
-
-<h1 align="center">👋 Hola, soy <span style="color:#7C4DFF">Valery Lucero</span></h1>
+<h1 align="center">👋 Hola, soy <span style="color:#7C4DFF">Valeria Lucero</span></h1>
 
 <h3 align="center">Frontend Developer en formación • Ingeniera en Tecnologías de la Información</h3>
 

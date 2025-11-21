@@ -1,7 +1,7 @@
 <!-- Banner -->
 <h1 align="center">👋 Hola, soy <span style="color:#7C4DFF">Valeria Lucero</span></h1>
 
-<h3 align="center">Frontend Developer en formación • Ingeniera en Tecnologías de la Información</h3>
+<h6 align="center">Frontend Developer en formación • Ingeniera en Tecnologías de la Información</h6>
 
 ---
 
